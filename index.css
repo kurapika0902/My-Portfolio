@@ -116,12 +116,6 @@ nav{
     color: #022a5e;
 }
 
-.scroll_btn{
-    position: absolute;
-    bottom: 2vh;
-    right: 3vh;
-}
-
 .about_section{
     position: relative;
     width: 100vw;
@@ -294,11 +288,14 @@ nav{
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.2);
+    text-decoration: none;
+    color: #022a5e;
 }
 
 .contact_item:hover{
     transform: translateY(-10px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    color: #b6d5eb;
 }
 
 .contact_icon{
@@ -313,17 +310,12 @@ nav{
     color: #b6d5eb;
 }
 
-.contact_item a{
-    text-decoration: none;
-    color: #022a5e;
+.contact_item span{
     font-size: 1.5vw;
     font-weight: 500;
-    transition: color 0.3s ease;
 }
 
-.contact_item a:hover{
-    color: #b6d5eb;
-}
+
 
 .footer{
     width: 100vw;
@@ -382,7 +374,7 @@ nav{
         width: 8vw;
         height: 8vw;
     }
-    .contact_item a{
+    .contact_item span{
         font-size: 4vw;
     }
     .contact_section h2{
@@ -403,7 +395,7 @@ nav{
         width: 10vw;
         height: 10vw;
     }
-    .contact_item a{
+    .contact_item span{
         font-size: 5vw;
     }
 }
